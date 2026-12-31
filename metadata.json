@@ -1,0 +1,8 @@
+{
+  "name": "Cute Socks Matching Worksheet Maker",
+  "description": "Customize titles, pair count, shuffle layout & themes to generate 100% vector printable sock matching worksheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
